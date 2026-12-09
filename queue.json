@@ -1,275 +1,191 @@
 {
-  "version": 1,
-  "raetsel": [
+  "version": 2,
+  "tage": [
     {
-      "nr": 1,
-      "titel": "Welches Wort fehlt?",
-      "kategorie": "Wort",
-      "schwierigkeit": 1,
-      "frage": "posts/01-frage.jpg",
-      "loesung": "posts/01-loesung.jpg",
-      "caption": "Welches Wort fehlt? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 1,
+      "raetsel_nr": [
+        21,
+        6,
+        31
+      ],
+      "titel": "Was bin ich? · Die Bäckerei-Frage · Die Schnecke im Brunnen",
+      "bilder": [
+        "posts/21-frage.jpg",
+        "posts/06-frage.jpg",
+        "posts/31-frage.jpg",
+        "posts/21-loesung.jpg",
+        "posts/06-loesung.jpg",
+        "posts/31-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Was bin ich?\n2️⃣ Mittel: Die Bäckerei-Frage\n3️⃣ Schwer: Die Schnecke im Brunnen\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 6,
-      "titel": "Die Bäckerei-Frage",
-      "kategorie": "Logik",
-      "schwierigkeit": 2,
-      "frage": "posts/06-frage.jpg",
-      "loesung": "posts/06-loesung.jpg",
-      "caption": "Die Bäckerei-Frage 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 2,
+      "raetsel_nr": [
+        12,
+        11,
+        14
+      ],
+      "titel": "Welche Zahl kommt als Nächstes? · Welche Zahl kommt als Nächstes? · Was ergibt die letzte Zeile?",
+      "bilder": [
+        "posts/12-frage.jpg",
+        "posts/11-frage.jpg",
+        "posts/14-frage.jpg",
+        "posts/12-loesung.jpg",
+        "posts/11-loesung.jpg",
+        "posts/14-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Welche Zahl kommt als Nächstes?\n2️⃣ Mittel: Welche Zahl kommt als Nächstes?\n3️⃣ Schwer: Was ergibt die letzte Zeile?\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 11,
-      "titel": "Welche Zahl kommt als Nächstes?",
-      "kategorie": "Zahlen",
-      "schwierigkeit": 2,
-      "frage": "posts/11-frage.jpg",
-      "loesung": "posts/11-loesung.jpg",
-      "caption": "Welche Zahl kommt als Nächstes? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 3,
+      "raetsel_nr": [
+        1,
+        20,
+        18
+      ],
+      "titel": "Welches Wort fehlt? · Rechne im Kopf mit · Wie viele Dreiecke siehst du?",
+      "bilder": [
+        "posts/01-frage.jpg",
+        "posts/20-frage.jpg",
+        "posts/18-frage.jpg",
+        "posts/01-loesung.jpg",
+        "posts/20-loesung.jpg",
+        "posts/18-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Welches Wort fehlt?\n2️⃣ Mittel: Rechne im Kopf mit\n3️⃣ Schwer: Wie viele Dreiecke siehst du?\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 16,
-      "titel": "Findest du das N?",
-      "kategorie": "Konzentration",
-      "schwierigkeit": 1,
-      "frage": "posts/16-frage.jpg",
-      "loesung": "posts/16-loesung.jpg",
-      "caption": "Findest du das N? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 4,
+      "raetsel_nr": [
+        26,
+        2,
+        8
+      ],
+      "titel": "Finde das Gegenteil · Welches Wort fehlt? · Wie viele Kinder?",
+      "bilder": [
+        "posts/26-frage.jpg",
+        "posts/02-frage.jpg",
+        "posts/08-frage.jpg",
+        "posts/26-loesung.jpg",
+        "posts/02-loesung.jpg",
+        "posts/08-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Finde das Gegenteil\n2️⃣ Mittel: Welches Wort fehlt?\n3️⃣ Schwer: Wie viele Kinder?\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 21,
-      "titel": "Was bin ich?",
-      "kategorie": "Teekesselchen",
-      "schwierigkeit": 1,
-      "frage": "posts/21-frage.jpg",
-      "loesung": "posts/21-loesung.jpg",
-      "caption": "Was bin ich? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 5,
+      "raetsel_nr": [
+        16,
+        23,
+        33
+      ],
+      "titel": "Findest du das N? · Welches Obst versteckt sich? · Die Maschinen-Frage",
+      "bilder": [
+        "posts/16-frage.jpg",
+        "posts/23-frage.jpg",
+        "posts/33-frage.jpg",
+        "posts/16-loesung.jpg",
+        "posts/23-loesung.jpg",
+        "posts/33-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Findest du das N?\n2️⃣ Mittel: Welches Obst versteckt sich?\n3️⃣ Schwer: Die Maschinen-Frage\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 26,
-      "titel": "Finde das Gegenteil",
-      "kategorie": "Sprache",
-      "schwierigkeit": 1,
-      "frage": "posts/26-frage.jpg",
-      "loesung": "posts/26-loesung.jpg",
-      "caption": "Finde das Gegenteil 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 6,
+      "raetsel_nr": [
+        4,
+        15,
+        17
+      ],
+      "titel": "Stell die Buchstaben um · Wie schwer ist der Ziegel? · Sag die FARBE – nicht das Wort",
+      "bilder": [
+        "posts/04-frage.jpg",
+        "posts/15-frage.jpg",
+        "posts/17-frage.jpg",
+        "posts/04-loesung.jpg",
+        "posts/15-loesung.jpg",
+        "posts/17-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Stell die Buchstaben um\n2️⃣ Mittel: Wie schwer ist der Ziegel?\n3️⃣ Schwer: Sag die FARBE – nicht das Wort\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 2,
-      "titel": "Welches Wort fehlt?",
-      "kategorie": "Wort",
-      "schwierigkeit": 2,
-      "frage": "posts/02-frage.jpg",
-      "loesung": "posts/02-loesung.jpg",
-      "caption": "Welches Wort fehlt? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 7,
+      "raetsel_nr": [
+        30,
+        10,
+        9
+      ],
+      "titel": "Wie viele Monate haben 28 Tage? · Vater und Sohn · Die Zeiger der Uhr",
+      "bilder": [
+        "posts/30-frage.jpg",
+        "posts/10-frage.jpg",
+        "posts/09-frage.jpg",
+        "posts/30-loesung.jpg",
+        "posts/10-loesung.jpg",
+        "posts/09-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Wie viele Monate haben 28 Tage?\n2️⃣ Mittel: Vater und Sohn\n3️⃣ Schwer: Die Zeiger der Uhr\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 7,
-      "titel": "Die Seerosen im Teich",
-      "kategorie": "Logik",
-      "schwierigkeit": 2,
-      "frage": "posts/07-frage.jpg",
-      "loesung": "posts/07-loesung.jpg",
-      "caption": "Die Seerosen im Teich 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 8,
+      "raetsel_nr": [
+        22,
+        29,
+        28
+      ],
+      "titel": "Was bin ich? · Welcher Tag ist übermorgen? · Welche Zahl passt nicht?",
+      "bilder": [
+        "posts/22-frage.jpg",
+        "posts/29-frage.jpg",
+        "posts/28-frage.jpg",
+        "posts/22-loesung.jpg",
+        "posts/29-loesung.jpg",
+        "posts/28-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Was bin ich?\n2️⃣ Mittel: Welcher Tag ist übermorgen?\n3️⃣ Schwer: Welche Zahl passt nicht?\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 12,
-      "titel": "Welche Zahl kommt als Nächstes?",
-      "kategorie": "Zahlen",
-      "schwierigkeit": 1,
-      "frage": "posts/12-frage.jpg",
-      "loesung": "posts/12-loesung.jpg",
-      "caption": "Welche Zahl kommt als Nächstes? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 9,
+      "raetsel_nr": [
+        27,
+        3,
+        32
+      ],
+      "titel": "Was gehört nicht dazu? · Welches Wort fehlt? · Welche Zahl kommt als Nächstes?",
+      "bilder": [
+        "posts/27-frage.jpg",
+        "posts/03-frage.jpg",
+        "posts/32-frage.jpg",
+        "posts/27-loesung.jpg",
+        "posts/03-loesung.jpg",
+        "posts/32-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Was gehört nicht dazu?\n2️⃣ Mittel: Welches Wort fehlt?\n3️⃣ Schwer: Welche Zahl kommt als Nächstes?\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     },
     {
-      "nr": 17,
-      "titel": "Sag die FARBE – nicht das Wort",
-      "kategorie": "Konzentration",
-      "schwierigkeit": 3,
-      "frage": "posts/17-frage.jpg",
-      "loesung": "posts/17-loesung.jpg",
-      "caption": "Sag die FARBE – nicht das Wort 🧠\n\nSchwierigkeit: ●●●\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 22,
-      "titel": "Was bin ich?",
-      "kategorie": "Teekesselchen",
-      "schwierigkeit": 1,
-      "frage": "posts/22-frage.jpg",
-      "loesung": "posts/22-loesung.jpg",
-      "caption": "Was bin ich? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 27,
-      "titel": "Was gehört nicht dazu?",
-      "kategorie": "Logik",
-      "schwierigkeit": 1,
-      "frage": "posts/27-frage.jpg",
-      "loesung": "posts/27-loesung.jpg",
-      "caption": "Was gehört nicht dazu? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 3,
-      "titel": "Welches Wort fehlt?",
-      "kategorie": "Wort",
-      "schwierigkeit": 2,
-      "frage": "posts/03-frage.jpg",
-      "loesung": "posts/03-loesung.jpg",
-      "caption": "Welches Wort fehlt? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 8,
-      "titel": "Wie viele Kinder?",
-      "kategorie": "Logik",
-      "schwierigkeit": 3,
-      "frage": "posts/08-frage.jpg",
-      "loesung": "posts/08-loesung.jpg",
-      "caption": "Wie viele Kinder? 🧠\n\nSchwierigkeit: ●●●\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 13,
-      "titel": "Welche Zahl kommt als Nächstes?",
-      "kategorie": "Zahlen",
-      "schwierigkeit": 2,
-      "frage": "posts/13-frage.jpg",
-      "loesung": "posts/13-loesung.jpg",
-      "caption": "Welche Zahl kommt als Nächstes? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 18,
-      "titel": "Wie viele Dreiecke siehst du?",
-      "kategorie": "Wahrnehmung",
-      "schwierigkeit": 3,
-      "frage": "posts/18-frage.jpg",
-      "loesung": "posts/18-loesung.jpg",
-      "caption": "Wie viele Dreiecke siehst du? 🧠\n\nSchwierigkeit: ●●●\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 23,
-      "titel": "Welches Obst versteckt sich?",
-      "kategorie": "Buchstabensalat",
-      "schwierigkeit": 2,
-      "frage": "posts/23-frage.jpg",
-      "loesung": "posts/23-loesung.jpg",
-      "caption": "Welches Obst versteckt sich? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 28,
-      "titel": "Welche Zahl passt nicht?",
-      "kategorie": "Zahlen",
-      "schwierigkeit": 3,
-      "frage": "posts/28-frage.jpg",
-      "loesung": "posts/28-loesung.jpg",
-      "caption": "Welche Zahl passt nicht? 🧠\n\nSchwierigkeit: ●●●\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 4,
-      "titel": "Stell die Buchstaben um",
-      "kategorie": "Anagramm",
-      "schwierigkeit": 1,
-      "frage": "posts/04-frage.jpg",
-      "loesung": "posts/04-loesung.jpg",
-      "caption": "Stell die Buchstaben um 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 9,
-      "titel": "Die Zeiger der Uhr",
-      "kategorie": "Logik",
-      "schwierigkeit": 3,
-      "frage": "posts/09-frage.jpg",
-      "loesung": "posts/09-loesung.jpg",
-      "caption": "Die Zeiger der Uhr 🧠\n\nSchwierigkeit: ●●●\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 14,
-      "titel": "Was ergibt die letzte Zeile?",
-      "kategorie": "Zahlen",
-      "schwierigkeit": 3,
-      "frage": "posts/14-frage.jpg",
-      "loesung": "posts/14-loesung.jpg",
-      "caption": "Was ergibt die letzte Zeile? 🧠\n\nSchwierigkeit: ●●●\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 19,
-      "titel": "Wie viele F stecken im Satz?",
-      "kategorie": "Konzentration",
-      "schwierigkeit": 2,
-      "frage": "posts/19-frage.jpg",
-      "loesung": "posts/19-loesung.jpg",
-      "caption": "Wie viele F stecken im Satz? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 24,
-      "titel": "Welches Wort fehlt?",
-      "kategorie": "Wort",
-      "schwierigkeit": 1,
-      "frage": "posts/24-frage.jpg",
-      "loesung": "posts/24-loesung.jpg",
-      "caption": "Welches Wort fehlt? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 29,
-      "titel": "Welcher Tag ist übermorgen?",
-      "kategorie": "Kalender",
-      "schwierigkeit": 2,
-      "frage": "posts/29-frage.jpg",
-      "loesung": "posts/29-loesung.jpg",
-      "caption": "Welcher Tag ist übermorgen? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 5,
-      "titel": "Vervollständige das Sprichwort",
-      "kategorie": "Sprichwort",
-      "schwierigkeit": 1,
-      "frage": "posts/05-frage.jpg",
-      "loesung": "posts/05-loesung.jpg",
-      "caption": "Vervollständige das Sprichwort 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 10,
-      "titel": "Vater und Sohn",
-      "kategorie": "Logik",
-      "schwierigkeit": 2,
-      "frage": "posts/10-frage.jpg",
-      "loesung": "posts/10-loesung.jpg",
-      "caption": "Vater und Sohn 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 15,
-      "titel": "Wie schwer ist der Ziegel?",
-      "kategorie": "Zahlen",
-      "schwierigkeit": 2,
-      "frage": "posts/15-frage.jpg",
-      "loesung": "posts/15-loesung.jpg",
-      "caption": "Wie schwer ist der Ziegel? 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 20,
-      "titel": "Rechne im Kopf mit",
-      "kategorie": "Kopfrechnen",
-      "schwierigkeit": 2,
-      "frage": "posts/20-frage.jpg",
-      "loesung": "posts/20-loesung.jpg",
-      "caption": "Rechne im Kopf mit 🧠\n\nSchwierigkeit: ●●○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 25,
-      "titel": "Drei Klassiker aus dem Kreuzworträtsel",
-      "kategorie": "Kreuzworträtsel",
-      "schwierigkeit": 1,
-      "frage": "posts/25-frage.jpg",
-      "loesung": "posts/25-loesung.jpg",
-      "caption": "Drei Klassiker aus dem Kreuzworträtsel 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
-    },
-    {
-      "nr": 30,
-      "titel": "Wie viele Monate haben 28 Tage?",
-      "kategorie": "Fangfrage",
-      "schwierigkeit": 1,
-      "frage": "posts/30-frage.jpg",
-      "loesung": "posts/30-loesung.jpg",
-      "caption": "Wie viele Monate haben 28 Tage? 🧠\n\nSchwierigkeit: ●○○\n\nSchreib deine Antwort in die Kommentare – die Lösung findest du auf der nächsten Folie 👉\n\nJeden Tag ein neues Rätsel. Speicher dir den Post und fordere Freunde heraus!\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
+      "tag": 10,
+      "raetsel_nr": [
+        24,
+        19,
+        34
+      ],
+      "titel": "Welches Wort fehlt? · Wie viele F stecken im Satz? · Silvester-Frage",
+      "bilder": [
+        "posts/24-frage.jpg",
+        "posts/19-frage.jpg",
+        "posts/34-frage.jpg",
+        "posts/24-loesung.jpg",
+        "posts/19-loesung.jpg",
+        "posts/34-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Welches Wort fehlt?\n2️⃣ Mittel: Wie viele F stecken im Satz?\n3️⃣ Schwer: Silvester-Frage\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache"
     }
+  ],
+  "reserve_nr": [
+    5,
+    7,
+    13,
+    25
   ]
 }
