@@ -1,0 +1,78 @@
+{
+  "erstellt": "2026-12-18T15:01:33.143Z",
+  "tage": [
+    [
+      {
+        "schwierigkeit": "leicht",
+        "rubrik": "DER KREUZWORT-JOURNALIST",
+        "titel": "Was bin ich?",
+        "frage": "Ich habe ein großes **Auge**, sehe aber absolut nichts. Ich stehe meistens draußen und trage oft nasse Kleidung.\n\nWas bin ich?",
+        "loesung_kurz": "Eine Nadel",
+        "loesung_text": "Eine Näh-, Steck- oder Stricknadel besitzt ein Nadelöhr und wird im Haushalt genutzt.",
+        "schritte": [
+          "Hat ein **Öhr** (Auge)",
+          "Wird im **Haushalt** benutzt"
+        ],
+        "typischer_fehler": "Ein Sturm"
+      },
+      {
+        "schwierigkeit": "mittel",
+        "rubrik": "DER GEDÄCHTNISTRAINER",
+        "titel": "Kopfrechnen-Kette",
+        "frage": "Starte bei **50**. \n\nHalbiere die Zahl, subtrahiere **5**, multipliziere das Ergebnis mit **3** und ziehe zum Schluss **10** ab.\n\nWelche Zahl kommt heraus?",
+        "loesung_kurz": "50",
+        "loesung_text": "Die Rechnung lautet: 50 geteilt durch 2 = 25, minus 5 = 20, mal 3 = 60, minus 10 = 50.",
+        "schritte": [
+          "50 geteilt durch 2 = **25**",
+          "25 minus 5 = **20**",
+          "20 mal 3 = **60** und minus 10 = **50**"
+        ],
+        "typischer_fehler": "40"
+      },
+      {
+        "schwierigkeit": "schwer",
+        "rubrik": "DER DENKSPORTLER",
+        "titel": "Der Apfel-Diebstahl",
+        "frage": "Drei Diebe stehlen einen Sack mit Äpfeln. Nachts wacht der erste Dieb auf und teilt die Äpfel durch **3**, ein Apfel bleibt übrig, den er isst. Er nimmt sein Drittel und schläft weiter. Am Morgen passiert dasselbe.\n\nWie viele Äpfel waren es mindestens?",
+        "loesung_kurz": "79 Äpfel",
+        "loesung_text": "Bei 79 Äpfeln isst der erste 1, teilt 78 durch 3 (26), lässt 52 zurück. Der nächste isst 1 (51), teilt durch 3 (17), lässt 34 zurück. Am Morgen dasselbe.",
+        "schritte": [
+          "Rückwärts rechnen ab dem **Morgen**",
+          "Letzter Rest muss durch **3** teilbar sein",
+          "Mindestanzahl startet bei **79**"
+        ],
+        "typischer_fehler": "81 Äpfel"
+      }
+    ]
+  ],
+  "reserve": [
+    {
+      "schwierigkeit": "schwer",
+      "rubrik": "DER DENKSPORTLER",
+      "titel": "Das Alter der Mutter",
+      "frage": "Eine Mutter ist heute genau **21 Jahre** älter als ihr Kind. In genau **6 Jahren** wird die Mutter exakt **viermal** so alt sein wie ihr Kind.\n\nWie alt ist das Kind heute?",
+      "loesung_kurz": "1 Jahr alt",
+      "loesung_text": "Sei x das Alter des Kindes. Mutter = x + 21. In 6 Jahren: x + 27 = 4(x + 6). Daraus folgt x = 1.",
+      "schritte": [
+        "Altersdifferenz bleibt immer **21 Jahre**",
+        "In 6 Jahren ist Kind **x + 6**, Mutter **x + 27**",
+        "Gleichung: 4*(x+6) = x+27 -> **x = 1**"
+      ],
+      "typischer_fehler": "5 Jahre"
+    },
+    {
+      "schwierigkeit": "schwer",
+      "rubrik": "DER DENKSPORTLER",
+      "titel": "Die Melonen-Falle",
+      "frage": "Eine Wassermelone wiegt **10 kg** und besteht zu **99%** aus Wasser. Sie liegt in der Sonne und verliert so viel Wasser, dass sie nur noch zu **98%** aus Wasser besteht.\n\nWie viel wiegt sie jetzt?",
+      "loesung_kurz": "5 kg",
+      "loesung_text": "Der feste Anteil (Trockenmasse) beträgt 1% von 10 kg = 0,1 kg. Wenn dieser Anteil nun 2% des neuen Gewichts ausmacht, wiegt die Melone 5 kg.",
+      "schritte": [
+        "Fester Kern wiegt **0,1 kg** (1% von 10 kg)",
+        "Der Kern bleibt über die Zeit **konstant**",
+        "Neuer Kernanteil von **2%** ergibt **5 kg** Gesamtgewicht"
+      ],
+      "typischer_fehler": "9 kg"
+    }
+  ]
+}
