@@ -426,6 +426,56 @@
    "loesung": "Nur 3 Personen Es sind Großvater, Vater und Sohn. Der Vater ist zugleich Vater und Sohn – also drei Personen, drei Fische.",
    "quelle": "n8n",
    "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 47,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Ich habe ein großes Auge, sehe aber absolut nichts. Ich stehe meistens draußen und trage oft nasse Kleidung.  Was bin ich?",
+   "loesung": "Eine Nadel Eine Näh-, Steck- oder Stricknadel besitzt ein Nadelöhr und wird im Haushalt genutzt.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 48,
+   "schwierigkeit": "mittel",
+   "titel": "Kopfrechnen-Kette",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Starte bei 50.   Halbiere die Zahl, subtrahiere 5, multipliziere das Ergebnis mit 3 und ziehe zum Schluss 10 ab.  Welche Zahl kommt heraus?",
+   "loesung": "50 Die Rechnung lautet: 50 geteilt durch 2 = 25, minus 5 = 20, mal 3 = 60, minus 10 = 50.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 49,
+   "schwierigkeit": "schwer",
+   "titel": "Der Apfel-Diebstahl",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Drei Diebe stehlen einen Sack mit Äpfeln. Nachts wacht der erste Dieb auf und teilt die Äpfel durch 3, ein Apfel bleibt übrig, den er isst. Er nimmt sein Drittel und schläft weiter. Am Morgen passiert dasselbe.  Wie viele Äpfel waren es mindestens?",
+   "loesung": "79 Äpfel Bei 79 Äpfeln isst der erste 1, teilt 78 durch 3 (26), lässt 52 zurück. Der nächste isst 1 (51), teilt durch 3 (17), lässt 34 zurück. Am Morgen dasselbe.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 50,
+   "schwierigkeit": "schwer",
+   "titel": "Das Alter der Mutter",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Eine Mutter ist heute genau 21 Jahre älter als ihr Kind. In genau 6 Jahren wird die Mutter exakt viermal so alt sein wie ihr Kind.  Wie alt ist das Kind heute?",
+   "loesung": "1 Jahr alt Sei x das Alter des Kindes. Mutter = x + 21. In 6 Jahren: x + 27 = 4(x + 6). Daraus folgt x = 1.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 51,
+   "schwierigkeit": "schwer",
+   "titel": "Die Melonen-Falle",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Eine Wassermelone wiegt 10 kg und besteht zu 99% aus Wasser. Sie liegt in der Sonne und verliert so viel Wasser, dass sie nur noch zu 98% aus Wasser besteht.  Wie viel wiegt sie jetzt?",
+   "loesung": "5 kg Der feste Anteil (Trockenmasse) beträgt 1% von 10 kg = 0,1 kg. Wenn dieser Anteil nun 2% des neuen Gewichts ausmacht, wiegt die Melone 5 kg.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
   }
  ]
 }

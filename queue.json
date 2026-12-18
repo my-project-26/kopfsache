@@ -322,13 +322,38 @@
         "posts/45-weg.jpg",
         "posts/46-weg.jpg"
       ]
+    },
+    {
+      "tag": 15,
+      "raetsel_nr": [
+        47,
+        48,
+        49
+      ],
+      "titel": "Was bin ich? · Kopfrechnen-Kette · Der Apfel-Diebstahl",
+      "bilder": [
+        "posts/47-frage.jpg",
+        "posts/48-frage.jpg",
+        "posts/49-frage.jpg",
+        "posts/47-loesung.jpg",
+        "posts/48-loesung.jpg",
+        "posts/49-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Was bin ich?\n2️⃣ Mittel: Kopfrechnen-Kette\n3️⃣ Schwer: Der Apfel-Diebstahl\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache",
+      "wege": [
+        "posts/47-weg.jpg",
+        "posts/48-weg.jpg",
+        "posts/49-weg.jpg"
+      ]
     }
   ],
   "reserve_nr": [
     5,
     7,
     13,
-    25
+    25,
+    50,
+    51
   ],
   "reserve": {
     "1": [
@@ -363,6 +388,21 @@
         "weg": "posts/13-weg.jpg"
       }
     ],
-    "3": []
+    "3": [
+      {
+        "nr": 50,
+        "titel": "Das Alter der Mutter",
+        "frage": "posts/50-frage.jpg",
+        "loesung": "posts/50-loesung.jpg",
+        "weg": "posts/50-weg.jpg"
+      },
+      {
+        "nr": 51,
+        "titel": "Die Melonen-Falle",
+        "frage": "posts/51-frage.jpg",
+        "loesung": "posts/51-loesung.jpg",
+        "weg": "posts/51-weg.jpg"
+      }
+    ]
   }
 }
