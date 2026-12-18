@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "raetsel": [
+  {
+   "nr": 1,
+   "schwierigkeit": "leicht",
+   "titel": "Welches Wort fehlt?",
+   "rubrik": "DER RÄTSELREDAKTEUR",
+   "frage": "Welches Wort fehlt? So geht's: Ein Wort passt hinter das erste und vor das zweite Wort. Beispiel: AUTO + BAHN > Autobahn - BAHN + HOF > Bahnhof Dress SO Erunanı | In beide Lücken gehört dasselbe Wort.",
+   "loesung": "TÜR Haustür und Türklingel. Die drei Kästchen verraten: genau drei Buchstaben.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 2,
+   "schwierigkeit": "mittel",
+   "titel": "Welches Wort fehlt?",
+   "rubrik": "DER RÄTSELREDAKTEUR",
+   "frage": "Welches Wort fehlt? So geht's: Ein Wort passt hinter das erste und vor das zweite Wort. Beispiel: AUTO + BAHN > Autobahn - BAHN + HOF > Bahnhof oma DON SOOOOE Ru | In beide Lücken gehört dasselbe Wort.",
+   "loesung": "SCHUTZ Sonnenschutz und Schutzbrille - sechs Buchstaben, beide Wörter ergeben Sinn.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 3,
+   "schwierigkeit": "mittel",
+   "titel": "Welches Wort fehlt?",
+   "rubrik": "DER RÄTSELREDAKTEUR",
+   "frage": "Welches Wort fehlt? So geht's: Ein Wort passt hinter das erste und vor das zweite Wort. Beispiel: AUTO + BAHN > Autobahn - BAHN + HOF > Bahnhof m OO On [eruanze] In beide Lücken gehört dasselbe Wort.",
+   "loesung": "TOPF Blumentopf und Topfpflanze. Wer „Vase\" dachte: Eine „Vasenpflanze” gibt es nicht.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 4,
+   "schwierigkeit": "leicht",
+   "titel": "Stell die Buchstaben um",
+   "rubrik": "DER RÄTSELREDAKTEUR",
+   "frage": "Stell die Buchstaben um NEBEL Daraus wird ein Wort, das jeder von uns hat - und nur einmal.",
+   "loesung": "LEBEN Dieselben fünf Buchstaben: N, E, B, E, L. Aus NEBEL wird LEBEN.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 5,
+   "schwierigkeit": "leicht",
+   "titel": "Vervollständige das Sprichwort",
+   "rubrik": "DER RÄTSELREDAKTEUR",
+   "frage": "Vervollständige das Sprichwort „Wer anderen eine Grube gräbt, ...\" Wie geht es weiter?",
+   "loesung": ".. lälltselbsthhinein. Wer anderen schaden will, schadet sich am Ende oft selbst. Das Sprichwort geht auf die Bibel zurück.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 6,
+   "schwierigkeit": "mittel",
+   "titel": "Die Bäckerei-Frage",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Die Bäckerei-Frage Ein Kaffee und ein Brötchen kosten zusammen 1,10 €. Der Kaffee kostet 1€ mehr als das Brötchen. Was kostet das Brötchen?",
+   "loesung": "> Cent Nicht 10 Cent! Brötchen 0,05 € + Kaffee 1,05 € = 1,10 €. Und 1,05 € ist genau 1 € mehr als 0,05 €.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 7,
+   "schwierigkeit": "mittel",
+   "titel": "Die Seerosen im Teich",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Die Seerosen im Teich Seerosen verdoppeln jeden Tag ihre Fläche. Nach 438 Tagen ist der ganze Teich bedeckt. Nach wie vielen Tagen war er halb bedeckt?",
+   "loesung": "Tag Weil sich die Fläche täglich verdoppelt, fehlt am Tag vor dem Ziel genau die Hälfte. Nicht Tag 24!",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 8,
+   "schwierigkeit": "schwer",
+   "titel": "Wie viele Kinder?",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Wie viele Kinder? In einer Familie hat jede Tochter genauso viele Schwestern wie Brüder. Jeder Sohn hat doppelt so viele Schwestern wie Brüder.",
+   "loesung": "7 Kinder A Töchter und 3 Söhne. Eine Tochter hat 3 Schwestern und 3 Brüder. Ein Sohn hat A Schwestern und 2 Brüder.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 9,
+   "schwierigkeit": "schwer",
+   "titel": "Die Zeiger der Uhr",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Die Zeiger der Uhr Wie oft liegen Stunden- und Minutenzeiger genau übereinander - von 12:00 Uhr mittags bis 23:59 Uhr?",
+   "loesung": "H-mal Nicht 12! Der Minutenzeiger überholt den Stundenzeiger alle 65 Minuten und 27 Sekunden. Zwischen 11 und 12 Uhr klappt es erst genau um 12:00.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 10,
+   "schwierigkeit": "mittel",
+   "titel": "Vater und Sohn",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Vater und Sohn Ein Vater ist heute dreimal so alt wie sein Sohn. In 10 Jahren ist er nur noch doppelt so alt. Wie alt sind beide heute?",
+   "loesung": "SO 10 Heute: Vater 30, Sohn 10. In 10 Jahren: 40 und 20 - genau doppelt so alt.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 11,
+   "schwierigkeit": "mittel",
+   "titel": "Welche Zahl kommt als Nächstes?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Welche Zahl kommtals Nächstes? 2 lle/kelzolsel|",
+   "loesung": "48 Die Abstände wachsen jedes Mal um 2: +4, +6, +8, +10, +12. Also 30 + 12 = 42.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 12,
+   "schwierigkeit": "leicht",
+   "titel": "Welche Zahl kommt als Nächstes?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Welche Zahl kommtals Nächstes? lalelslslelel",
+   "loesung": "lo Jede Zahl ist die Summe der beiden davor: 5 + 8 = 13. Das ist die berühmte Fibonacci-Folge.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 13,
+   "schwierigkeit": "mittel",
+   "titel": "Welche Zahl kommt als Nächstes?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Welche Zahl kommtals Nächstes? DEDGER",
+   "loesung": "65 Jede Zahl mal 2, dann minus 1: 33 x 2 - 1= 65. Die Abstände verdoppeln sich: 2, 4, 8, 16, 32.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 14,
+   "schwierigkeit": "schwer",
+   "titel": "Was ergibt die letzte Zeile?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Was ergibt die letzte Zeile”? ®:0:9@-350 ©:A+A=18 A-M=2 H+0xA=-?",
+   "loesung": "48 Kreis = 10, Dreieck = 4, Quadrat = 2. Achtung, Punkt vor Strich: 2 + (10 x 4) = 42 - nicht 48!",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 15,
+   "schwierigkeit": "mittel",
+   "titel": "Wie schwer ist der Ziegel?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Wie schwer ist der Ziegel? Ein Ziegelstein wiegt Ikg plus einen halben Ziegelstein. Wie schwer ist der ganze Ziegelstein?",
+   "loesung": "2kg Ist der halbe Ziegel 1 kg schwer, wiegt der ganze 2 kg. Probe: 1 kg + die Hälfte von 2 kg = 2 kg.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 16,
+   "schwierigkeit": "leicht",
+   "titel": "Findest du das N?",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Findest du das N? SsSsSsssssss SSSSsSsssss SSSSssssss SSSSSsssss SSSsSssssss SSZSssss=s=s SSSSssssss SSSSsssss",
+   "loesung": "Zeile? Z22222222 222222222 ZZ22222222 Z22222222 222222222 22@=2222z= Z22222222 Z22222222 Siebte Zeile, sechstes Zeichen. Geübte Augen schaffen es in unter 10 Sekunden.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 17,
+   "schwierigkeit": "schwer",
+   "titel": "Sag die FARBE – nicht das Wort",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Sag die FARBE - nicht das Wort ROT GRÜN BLAU SCHWARZ BLAU ROT SCHWARZ GRÜN GRÜN BLAU ROT SCHWARZ Laut, von links nach rechts. Schaffst du alle 12 ohne Fehler?",
+   "loesung": "Stroop-Eiiekt Richtig wäre: Blau, Rot, Schwarz, Grün - Rot, Grün, Blau, Schwarz - Blau, Grün, Schwarz, Rot. Lesen läuft automatisch - das Gehirn muss bremsen.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 18,
+   "schwierigkeit": "schwer",
+   "titel": "Wie viele Dreiecke siehst du?",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Wie viele Dreiecke siehst du?",
+   "loesung": "12 Oben unter dem Querstrich: 6 Dreiecke (je 2 der 4 Linien bilden eins). Mit der Grundlinie noch einmal 6. Zusammen 12.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 19,
+   "schwierigkeit": "mittel",
+   "titel": "Wie viele F stecken im Satz?",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Wie viele F stecken im Satz? FRISCHER KAFFEE AUF DEM TISCH IST OFT DER BESTE START IN DEN TAG FÜR VIELE. Nur einmal lesen - dann zählen.",
+   "loesung": "6 FRISCHER, KAFFEE (2), AUF, OFT, FÜR. Das F in kurzen Wörtern wie „auf“ und „oft\" überliest das Gehirn gern.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 20,
+   "schwierigkeit": "mittel",
+   "titel": "Rechne im Kopf mit",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Rechne im Kopf mit [4 x» 3 > +4 > +5 > X%X8 > -10 Ohne Zettel! Was kommt heraus?",
+   "loesung": "sl 7x3=21-21+4=25:25+5=5:5x8=40 - 40 - 10 = 30.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 21,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Was bin ich? Ich halte Türen verschlossen. Und früher wohnten Könige in mir.",
+   "loesung": "SCHLOSS Das Türschloss und das Königsschloss - ein Wort, zwei Bedeutungen. Ein klassisches Teekesselchen.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 22,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Was bin ich? Im Park sitzt man auf mir. Und man bringt sein Geld zu mir.",
+   "loesung": "BANK Die Parkbank und die Bank fürs Geld. Beide kommen vom alten Wort für einen Tisch zum Geldwechseln.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 23,
+   "schwierigkeit": "mittel",
+   "titel": "Welches Obst versteckt sich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Welches Obst versteckt sich? NERIB GEIEF NANEAB",
+   "loesung": "Birne - Feige - Banane Alle Buchstaben bleiben, nur die Reihenfolge ändert sich: NERIB > BIRNE, GEIEF > FEIGE, NANEAB > BANANE.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 24,
+   "schwierigkeit": "leicht",
+   "titel": "Welches Wort fehlt?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Welches Wort fehlt? Ein Wort passt hinter alle drei: amp OOOO [russ ]I000 [ren OO",
+   "loesung": "BALL Handball, Fußball, Tennisball. Vier Kästchen, vier Buchstaben.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 25,
+   "schwierigkeit": "leicht",
+   "titel": "Drei Klassiker aus dem Kreuzworträtsel",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Drei Klassiker aus dem Kreuzworträtsel Fluss in Ägypten u | | Papageienart IE] Hauptstadt Norwegens IE JE]",
+   "loesung": "Nil- Ara - Oslo Fluss in Ägypten [nl ı]t] Papageienart [allr||al Hauptstadt Norwegens [ol[s [rt ][o] Diese drei tauchen seit Jahrzehnten in fast jedem Kreuzworträtsel auf. Wer sie kennt, kommt schneller voran.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 26,
+   "schwierigkeit": "leicht",
+   "titel": "Finde das Gegenteil",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Finde das Gegenteil hell > ? laut > ? früh > ? voll > ? 1/3 - Leicht Nächstes Rätsel >",
+   "loesung": "dunkel - leise - spät - leer Gegenteile trainieren den Wortschatz. Schnell zu antworten ist dabei wichtiger, als lange zu überlegen.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 27,
+   "schwierigkeit": "leicht",
+   "titel": "Was gehört nicht dazu?",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Was gehört nicht dazu? Rose - Tulpe - Eiche - Nelke",
+   "loesung": "Eiche Rose, Tulpe und Nelke sind Blumen. Die Eiche ist ein Baum.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 28,
+   "schwierigkeit": "schwer",
+   "titel": "Welche Zahl passt nicht?",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Welche Zahl passt nicht? feel]",
+   "loesung": "2l 21=3x 7. Alle anderen sind Primzahlen: Sie lassen sich nur durch 1 und sich selbst teilen.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 29,
+   "schwierigkeit": "mittel",
+   "titel": "Welcher Tag ist übermorgen?",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Welcher Tag ist übermorgen? Vorgestern war Freitag. Welcher Tag ist übermorgen?",
+   "loesung": "Dienstag Vorgestern Freitag, gestern Samstag, heute Sonntag. Morgen ist Montag, übermorgen BIT-HEIETER",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 30,
+   "schwierigkeit": "leicht",
+   "titel": "Wie viele Monate haben 28 Tage?",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Wie viele Monate haben 28 Tage? =d Erst denken, dann antworten.",
+   "loesung": "Alle 12 Jeder Monat hat mindestens 28 Tage. Viele antworten spontan „nur der Februar\".",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 31,
+   "schwierigkeit": "schwer",
+   "titel": "Die Schnecke im Brunnen",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Die Schnecke im Brunnen Eine Schnecke sitzt unten in einem 10 m tiefen Brunnen. Tagsüber klettert sie 3m hoch, nachts rutscht sie 2m zurück. Am wievielten Tag ist sie oben?",
+   "loesung": "Am®. Tag Pro Tag und Nacht schafft sie nur Im. Nach 7 Tagen ist sie bei 7 m- am 8. Tag klettert sie die letzten 3 m und ist oben, bevor sie zurückrutscht.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 32,
+   "schwierigkeit": "schwer",
+   "titel": "Welche Zahl kommt als Nächstes?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Welche Zahl kommtals Nächstes? lbsjelzjkell?",
+   "loesung": "19 Abwechselnd +7 und -5: 8 > 15 > 10 > 17 > 12 > 19.",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 33,
+   "schwierigkeit": "schwer",
+   "titel": "Die Maschinen-Frage",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Die Maschinen-Frage 5 Maschinen brauchen 5 Minuten für 5 Teile. Wie lange brauchen 100 Maschinen für 100 Teile?",
+   "loesung": "> Minuten Jede Maschine braucht 5 Minuten für ein Teil. 100 Maschinen schaffen 100 Teile also in denselben 5 Minuten - nicht in 100!",
+   "quelle": "ocr"
+  },
+  {
+   "nr": 34,
+   "schwierigkeit": "schwer",
+   "titel": "Silvester-Frage",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Silvester-Frage Der 1. Januar eines Jahres ist ein Montag. Es ist kein Schaltjahr. Welcher Wochentag ist der 31. Dezember?",
+   "loesung": "Montag 365 Tage sind 52 Wochen plus 1 Tag. Der 31.12. liegt genau 52 Wochen nach dem 1.1. - also wieder ein Montag.",
+   "quelle": "ocr"
+  }
+ ]
+}
