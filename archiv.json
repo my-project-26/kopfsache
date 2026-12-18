@@ -306,6 +306,126 @@
    "frage": "Silvester-Frage Der 1. Januar eines Jahres ist ein Montag. Es ist kein Schaltjahr. Welcher Wochentag ist der 31. Dezember?",
    "loesung": "Montag 365 Tage sind 52 Wochen plus 1 Tag. Der 31.12. liegt genau 52 Wochen nach dem 1.1. - also wieder ein Montag.",
    "quelle": "ocr"
+  },
+  {
+   "nr": 35,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Je mehr ich trockne, desto nasser werde ich.  Was bin ich?",
+   "loesung": "Ein Handtuch Beim Abtrocknen nimmt das Handtuch das Wasser auf – es trocknet dich und wird dabei selbst nass.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 36,
+   "schwierigkeit": "mittel",
+   "titel": "Punkt vor Strich",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "7 + 7 : 7 + 7 × 7 − 7 = ?  Ohne Taschenrechner!",
+   "loesung": "50 Erst Punkt-, dann Strichrechnung: 7 : 7 = 1 und 7 × 7 = 49. Dann 7 + 1 + 49 − 7 = 50.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 37,
+   "schwierigkeit": "schwer",
+   "titel": "Der Zug im Tunnel",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Ein 1 km langer Zug fährt mit 60 km/h auf einen 1 km langen Tunnel zu.  Wie lange dauert es von der Einfahrt der Lok, bis der letzte Wagen den Tunnel verlassen hat?",
+   "loesung": "2 Minuten Der Zug muss den Tunnel und seine eigene Länge zurücklegen: 2 km. Bei 60 km/h schafft er 1 km pro Minute.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 38,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Ich habe ein Gesicht und zwei Zeiger.  Ich laufe den ganzen Tag, habe aber keine Beine.  Was bin ich?",
+   "loesung": "Eine Uhr Das Zifferblatt ist das „Gesicht“, die Zeiger zeigen die Zeit – und die Uhr „läuft“, ohne Beine.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 39,
+   "schwierigkeit": "mittel",
+   "titel": "Welcher Buchstabe fehlt?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "A – C – F – J – O – ?  Welcher Buchstabe kommt als Nächstes?",
+   "loesung": "U Die Abstände im Alphabet wachsen um eins: +2, +3, +4, +5 – als Nächstes +6. O ist der 15. Buchstabe, 15 + 6 = 21 = U.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 40,
+   "schwierigkeit": "schwer",
+   "titel": "Wer bin ich?",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "Ich bin eine dreistellige Zahl.  Meine Zehnerziffer ist um 5 größer als meine Einerziffer. Meine Hunderterziffer ist um 8 kleiner als meine Zehnerziffer.  Welche Zahl bin ich?",
+   "loesung": "194 Die Hunderterziffer ist mindestens 1, also muss die Zehnerziffer 9 sein. Dann Hunderter 1 und Einer 4.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 41,
+   "schwierigkeit": "leicht",
+   "titel": "Ecken zählen",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Auf dem Tisch liegen 3 Dreiecke und 2 Quadrate.  Wie viele Ecken sind das zusammen?",
+   "loesung": "17 Ecken Drei Dreiecke haben 3 × 3 = 9 Ecken, zwei Quadrate 2 × 4 = 8 Ecken. Zusammen 17.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 42,
+   "schwierigkeit": "mittel",
+   "titel": "Die Neun zählen",
+   "rubrik": "DER GEDÄCHTNISTRAINER",
+   "frage": "Du schreibst alle Zahlen von 1 bis 100 auf.  Wie oft schreibst du dabei die Ziffer 9?",
+   "loesung": "20-mal Zehnmal als Einerziffer (9, 19 … 99) und zehnmal als Zehnerziffer (90 bis 99). Die 99 zählt doppelt.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 43,
+   "schwierigkeit": "schwer",
+   "titel": "Die seltsame Zahlenreihe",
+   "rubrik": "DIE MATHELEHRERIN",
+   "frage": "1 – 11 – 21 – 1211 – 111221 – ?  Welche Zahl kommt als Nächstes?  Tipp: Lies die Zahlen laut vor.",
+   "loesung": "312211 Jede Zahl beschreibt die vorige: 111221 sind „drei Einsen, zwei Zweien, eine Eins“ – also 31 22 11.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 44,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Ich habe Städte, aber keine Häuser.  Ich habe Wälder, aber keine Bäume, und Flüsse, aber kein Wasser.  Was bin ich?",
+   "loesung": "Eine Landkarte Auf einer Landkarte ist alles nur eingezeichnet – Städte, Wälder und Flüsse, aber nichts davon echt.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 45,
+   "schwierigkeit": "mittel",
+   "titel": "Wer ist der Zweitälteste?",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Anna ist älter als Ben. Clara ist jünger als Ben, aber älter als David. Emil ist älter als Anna.  Wer ist der oder die Zweitälteste?",
+   "loesung": "Anna Die Reihenfolge ist Emil, Anna, Ben, Clara, David. Nur Emil ist älter als Anna.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 46,
+   "schwierigkeit": "schwer",
+   "titel": "Die Angler-Frage",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Zwei Väter und zwei Söhne gehen angeln. Sie fangen genau drei Fische.  Jeder bekommt einen ganzen Fisch. Wie ist das möglich?",
+   "loesung": "Nur 3 Personen Es sind Großvater, Vater und Sohn. Der Vater ist zugleich Vater und Sohn – also drei Personen, drei Fische.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-18"
   }
  ]
 }
