@@ -12,7 +12,7 @@
           ]
         }
       },
-      "id": "94156f5f-1ac3-491c-968d-4a3d7d6a460f",
+      "id": "e000cbf2-609c-494c-919e-eb72a3118708",
       "name": "Mo–Fr 9:05",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
@@ -23,7 +23,7 @@
     },
     {
       "parameters": {},
-      "id": "ad9e6c6a-f77b-4c91-bdf8-97441d7f3ae1",
+      "id": "5e955fab-e8e9-411c-9875-aafdbef650e4",
       "name": "Manuell starten",
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,
@@ -37,7 +37,7 @@
         "assignments": {
           "assignments": [
             {
-              "id": "30ae0fbe-a51a-4833-b6dc-45bc9a48ead2",
+              "id": "92bb042c-a4fe-4bd4-bfbb-7a332bcbc0f6",
               "name": "tage",
               "value": 1,
               "type": "number"
@@ -46,7 +46,7 @@
         },
         "options": {}
       },
-      "id": "0a26fc73-c902-49de-abe8-fd0f68a5d25c",
+      "id": "fe6a6aa0-8c1a-4c12-a14f-0289a5d944dd",
       "name": "Täglich: 1 Tag",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
@@ -60,7 +60,7 @@
         "assignments": {
           "assignments": [
             {
-              "id": "bbda35cd-6e09-4916-932b-77660f32494f",
+              "id": "e0b3a259-48a8-4bb2-9dea-f1c33ec5d33b",
               "name": "tage",
               "value": 10,
               "type": "number"
@@ -69,7 +69,7 @@
         },
         "options": {}
       },
-      "id": "76abcf03-2aa5-4d3a-adf3-a0ad94e916cc",
+      "id": "c47d6194-7fc9-4403-80f7-c61c06713c49",
       "name": "Manuell: 10 Tage",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
@@ -80,9 +80,9 @@
     },
     {
       "parameters": {
-        "jsCode": "// ===== Hier anpassen =====\nconst EINSTELLUNGEN = {\n  owner: 'my-project-26',          // GitHub-Konto\n  repo: 'kopfsache',               // Repo mit queue.json\n  branch: 'main',\n  telegram_chat_id: 'HIER_DEINE_CHAT_ID',\n  gemini_model: 'gemini-2.5-flash',\n  reserve_ziel: 2,                 // so viele Ersatzrätsel je Schwierigkeit\n  pro_runde: 12,                   // max. Rätsel pro Gemini-Anfrage\n  aehnlich_ab: 0.35,               // ab dieser Ähnlichkeit gilt ein Rätsel als \"gab es schon\"\n};\n// =========================\nconst tage = Number($input.first().json.tage) || 1;\nreturn [{ json: { ...EINSTELLUNGEN, tage } }];\n"
+        "jsCode": "// ===== Hier anpassen =====\nconst EINSTELLUNGEN = {\n  owner: 'my-project-26',          // GitHub-Konto\n  repo: 'kopfsache',               // Repo mit queue.json\n  branch: 'main',\n  telegram_chat_id: 'HIER_DEINE_CHAT_ID',\n  gemini_model: 'gemini-3.5-flash-lite',\n  reserve_ziel: 2,                 // so viele Ersatzrätsel je Schwierigkeit\n  pro_runde: 12,                   // max. Rätsel pro Gemini-Anfrage\n  aehnlich_ab: 0.35,               // ab dieser Ähnlichkeit gilt ein Rätsel als \"gab es schon\"\n};\n// =========================\nconst tage = Number($input.first().json.tage) || 1;\nreturn [{ json: { ...EINSTELLUNGEN, tage } }];\n"
       },
-      "id": "bb0e48de-2fce-4aec-ad45-84ef264618f5",
+      "id": "e03b19a1-8c36-4ef5-b1dc-092caf582b64",
       "name": "Einstellungen",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -111,7 +111,7 @@
         },
         "options": {}
       },
-      "id": "392d21da-2c68-4836-bf9e-951a495bc8a8",
+      "id": "3335b40c-dbe1-4335-b551-c9dddef61832",
       "name": "queue.json holen",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -140,7 +140,7 @@
         },
         "options": {}
       },
-      "id": "d99ce9c0-719f-499b-9b40-8ad6d13fad76",
+      "id": "a2d89530-7ace-49f7-9d51-665fe09c35e3",
       "name": "archiv.json holen",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -153,7 +153,7 @@
       "parameters": {
         "jsCode": "const cfg = $('Einstellungen').first().json;\nconst lies = (j) => JSON.parse(Buffer.from(String(j.content || ''), 'base64').toString('utf8'));\nconst queue = lies($('queue.json holen').first().json);\nconst archiv = lies($('archiv.json holen').first().json);\nconst STUFEN = ['leicht', 'mittel', 'schwer'];\n\nconst slots = [];\nfor (let t = 0; t < cfg.tage; t++) {\n  STUFEN.forEach((stufe, i) => slots.push({ id: `t${t}_${i}`, gruppe: 'tag', tag: t, pos: i, schwierigkeit: stufe }));\n}\nconst reserveFehlt = {};\nSTUFEN.forEach((stufe, i) => {\n  const da = ((queue.reserve || {})[String(i + 1)] || []).length;\n  const fehlt = Math.max(0, cfg.reserve_ziel - da);\n  reserveFehlt[stufe] = fehlt;\n  for (let n = 0; n < fehlt; n++) slots.push({ id: `r_${stufe}_${n}`, gruppe: 'reserve', schwierigkeit: stufe });\n});\n\nconst vergleich = (archiv.raetsel || []).map(r => ({\n  titel: r.titel || '',\n  frage: r.frage || '',\n  loesung: r.loesung || '',\n}));\n// Kurzliste für den Prompt (damit Gemini Bekanntes gar nicht erst vorschlägt)\nconst bekannt = vergleich.map(r => `- ${r.titel}: ${r.frage.slice(0, 120)} → ${r.loesung.split(' ').slice(0, 4).join(' ')}`);\n\nreturn [{ json: {\n  slots,\n  akzeptiert: {},\n  abgelehnt: [],\n  versuch: 0,\n  max_versuche: Math.ceil(slots.length / cfg.pro_runde) + 4,\n  fertig: slots.length === 0,\n  vergleich,\n  bekannt,\n  tage_in_queue: (queue.tage || []).length,\n  reserve_fehlt: reserveFehlt,\n} }];\n"
       },
-      "id": "34329982-a3aa-4725-a7a4-f8360e40839f",
+      "id": "ede901a4-8e1d-4320-aa03-9cac4826dac4",
       "name": "Bedarf berechnen",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -166,7 +166,7 @@
       "parameters": {
         "jsCode": "const cfg = $('Einstellungen').first().json;\nconst s = $input.first().json;\nconst offen = s.slots.filter(x => !s.akzeptiert[x.id]).slice(0, cfg.pro_runde);\n\nconst liste = offen.map(x => `- slot \"${x.id}\": ${x.schwierigkeit}`).join('\\n');\nconst schonDa = [...s.bekannt, ...Object.values(s.akzeptiert).map(r => `- ${r.titel}: ${r.frage.slice(0, 120)}`)].join('\\n');\nconst abgelehnt = s.abgelehnt.slice(-40).map(a => `- ${a.titel} (${a.grund})`).join('\\n') || '- keine';\n\nconst prompt = `Du schreibst Rätsel für den deutschen Instagram-Kanal \"Kopfsache\" (Gehirnjogging für Erwachsene jeden Alters).\n\nAUFTRAG: Schreibe für JEDEN der folgenden Slots genau 2 verschiedene Kandidaten (also ${offen.length * 2} Rätsel).\n${liste}\n\nSCHWIERIGKEIT\n- leicht: in 10–20 Sekunden lösbar (Wortspiel, Was bin ich?, Gegenteil, Oberbegriff, einfache Folge)\n- mittel: kurzes Nachdenken oder Kopfrechnen nötig, oft mit kleiner Falle\n- schwer: echte Denksport-Aufgabe mit Falle, trotzdem eindeutig und ohne Spezialwissen lösbar\n\nARTEN (bunt mischen, nicht zweimal dieselbe Art im selben Slot-Paar): Was bin ich?, Wort mit zwei Bedeutungen, fehlendes Wort zwischen zwei Wörtern, Buchstabensalat, Sprichwort ergänzen, Gegenteil, Was passt nicht?, Zahlenfolge, Kopfrechen-Kette, Textaufgabe mit Falle, Logik/Reihenfolge, Kalender/Uhrzeit, Alter, Gewicht/Preis.\nNICHT erlaubt: alles, was eine Zeichnung, ein Raster, Farben oder Figuren braucht; Wissensfragen; Fremdsprachen; Rätsel mit mehreren richtigen Antworten.\n\nRUBRIK (genau eine davon, passend zur Art): \"DER RÄTSELREDAKTEUR\" (Wortspiele, Sprichwörter), \"DER DENKSPORTLER\" (Textaufgaben mit Falle), \"DIE MATHELEHRERIN\" (Zahlenfolgen, Rechnen), \"DER GEDÄCHTNISTRAINER\" (Kopfrechen-Ketten, Merken, Zählen in Sätzen), \"DER KREUZWORT-JOURNALIST\" (Was bin ich?, Buchstabensalat, Doppelbedeutung), \"DIE ERGOTHERAPEUTIN\" (Gegenteile, Was passt nicht?, Kalender).\n\nFORM\n- titel: max. 38 Zeichen (z. B. \"Was bin ich?\", \"Die Bäckerei-Frage\")\n- frage: max. 220 Zeichen, Absätze mit Leerzeile (\\\\n\\\\n), wichtige Zahlen/Wörter mit **fett**, letzter Absatz ist die Frage\n- loesung_kurz: max. 22 Zeichen, nur die Antwort (z. B. \"Am 8. Tag\", \"SCHLOSS\", \"20 €\")\n- loesung_text: 1–2 Sätze, max. 170 Zeichen, erklärt kurz warum\n- schritte: 2–4 kurze Rechen-/Denkschritte, je max. 95 Zeichen, mit **fett** für Zwischenergebnisse\n- typischer_fehler: max. 55 Zeichen, die häufigste falsche Antwort mit Grund\n- Rechne jede Lösung selbst nach. Deutsche Rechtschreibung, \"du\"-Form.\n\nDIESE RÄTSEL GAB ES SCHON – nichts davon, auch nicht leicht abgewandelt (andere Zahlen, andere Wörter, gleiche Idee):\n${schonDa}\n\nZULETZT ABGELEHNT (nicht wiederholen):\n${abgelehnt}\n\nAntworte NUR mit JSON in genau dieser Form:\n{\"raetsel\":[{\"slot\":\"t0_0\",\"schwierigkeit\":\"leicht\",\"art\":\"...\",\"rubrik\":\"...\",\"titel\":\"...\",\"frage\":\"...\",\"loesung_kurz\":\"...\",\"loesung_text\":\"...\",\"schritte\":[\"...\"],\"typischer_fehler\":\"...\"}]}`;\n\nreturn [{ json: {\n  state: s,\n  offen_ids: offen.map(x => x.id),\n  body: {\n    contents: [{ role: 'user', parts: [{ text: prompt }] }],\n    generationConfig: { temperature: 1.0, responseMimeType: 'application/json' },\n  },\n} }];\n"
       },
-      "id": "b21c13ac-e64a-418a-89f0-1573135a41ec",
+      "id": "69c8b218-a7c9-44b0-83ee-9b6ca89ca6d3",
       "name": "Prompt bauen",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -188,7 +188,7 @@
           "timeout": 300000
         }
       },
-      "id": "85d1eb4b-e1b6-41d2-8c7c-0bee0ca6866a",
+      "id": "a9c4e0b7-fec3-4bc1-a59e-b5e3cd4d89dd",
       "name": "Gemini: Rätsel schreiben",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -204,7 +204,7 @@
       "parameters": {
         "jsCode": "const vorher = $('Prompt bauen').first().json;\nconst s = vorher.state;\nconst res = $input.first().json;\n\nconst text = ((res.candidates || [])[0]?.content?.parts || [])\n  .filter(p => !p.thought).map(p => p.text || '').join('');\nlet daten = {};\ntry {\n  daten = JSON.parse(text);\n} catch (e) {\n  const m = text.match(/\\{[\\s\\S]*\\}/);\n  try { daten = m ? JSON.parse(m[0]) : {}; } catch (e2) { daten = {}; }\n}\nconst STUFEN = ['leicht', 'mittel', 'schwer'];\nconst offenSlots = s.slots.filter(x => vorher.offen_ids.includes(x.id));\nconst kandidaten = (Array.isArray(daten.raetsel) ? daten.raetsel : [])\n  .filter(r => r && r.titel && r.frage && r.loesung_kurz && STUFEN.includes(r.schwierigkeit))\n  .map((r, i) => {\n    // Slot absichern: falls Gemini einen falschen Slot nennt, nach Schwierigkeit zuordnen\n    let slot = offenSlots.find(x => x.id === r.slot && x.schwierigkeit === r.schwierigkeit);\n    if (!slot) slot = offenSlots.find(x => x.schwierigkeit === r.schwierigkeit);\n    return {\n      id: `k${s.versuch}_${i}`,\n      slot: slot ? slot.id : null,\n      schwierigkeit: r.schwierigkeit,\n      rubrik: String(r.rubrik || '').toUpperCase().trim(),\n      titel: String(r.titel).trim(),\n      frage: String(r.frage).trim(),\n      loesung_kurz: String(r.loesung_kurz).trim(),\n      loesung_text: String(r.loesung_text || '').trim(),\n      schritte: Array.isArray(r.schritte) ? r.schritte.map(String).slice(0, 4) : [],\n      typischer_fehler: String(r.typischer_fehler || '').trim(),\n    };\n  })\n  .filter(k => k.slot);\n\nconst pruefliste = kandidaten.map(k =>\n  `### ${k.id} (${k.schwierigkeit})\\nFRAGE: ${k.frage}\\nANGEGEBENE LÖSUNG: ${k.loesung_kurz} – ${k.loesung_text}`).join('\\n\\n');\n\nconst prompt = `Du bist ein strenger Prüfer für Rätsel. Prüfe jedes Rätsel einzeln.\n1. Löse das Rätsel zuerst SELBST, ohne auf die angegebene Lösung zu schauen. Rechne Schritt für Schritt.\n2. Vergleiche dann mit der angegebenen Lösung.\n- korrekt = true nur, wenn die angegebene Lösung sicher stimmt.\n- eindeutig = true nur, wenn es genau eine sinnvolle Antwort gibt (keine zweite gute Lösung, keine Mehrdeutigkeit).\n- verstaendlich = true, wenn die Frage ohne Bild und ohne Spezialwissen klar ist.\n- schon_da = true, wenn das Rätsel dieselbe Idee hat wie eines aus der Liste BEREITS GEPOSTET (auch mit anderen Zahlen, Tieren, Namen oder Wörtern, z. B. Frosch statt Schnecke im Brunnen).\nIm Zweifel false (bei schon_da im Zweifel true).\n\nBEREITS GEPOSTET:\n${s.bekannt.join('\\n')}\n\n${pruefliste || '(keine Rätsel)'}\n\nAntworte NUR mit JSON:\n{\"pruefung\":[{\"id\":\"k0_0\",\"eigene_loesung\":\"...\",\"korrekt\":true,\"eindeutig\":true,\"verstaendlich\":true,\"schon_da\":false,\"grund\":\"kurz\"}]}`;\n\nreturn [{ json: {\n  state: s,\n  kandidaten,\n  body: {\n    contents: [{ role: 'user', parts: [{ text: prompt }] }],\n    generationConfig: { temperature: 0, responseMimeType: 'application/json' },\n  },\n} }];\n"
       },
-      "id": "3f435b6b-b774-4f03-83fd-7f7f677b2062",
+      "id": "c9c30c46-57d6-4dfc-b148-1ff24e66e3a0",
       "name": "Kandidaten lesen",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -226,7 +226,7 @@
           "timeout": 300000
         }
       },
-      "id": "08943208-769f-4d0c-90a9-912f14b785c5",
+      "id": "2247314f-d762-4c41-9905-e5c178f4632c",
       "name": "Gemini: Rätsel prüfen",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -242,7 +242,7 @@
       "parameters": {
         "jsCode": "const cfg = $('Einstellungen').first().json;\nconst vorher = $('Kandidaten lesen').first().json;\nconst s = vorher.state;\nconst res = $input.first().json;\n\n// --- Prüfergebnis lesen ---\nconst text = ((res.candidates || [])[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');\nlet pruef = {};\ntry { pruef = JSON.parse(text); } catch (e) {\n  const m = text.match(/\\{[\\s\\S]*\\}/); try { pruef = m ? JSON.parse(m[0]) : {}; } catch (e2) { pruef = {}; }\n}\nconst urteil = {};\nfor (const p of (pruef.pruefung || [])) urteil[p.id] = p;\n\n// --- Ähnlichkeit (gab es das Rätsel schon?) ---\nconst STOP = new Set(('und oder aber der die das den dem des ein eine einer einem einen ist sind war wird wie viele viel was wer wo mit von vom zum zur auf aus bei fuer ueber unter nach vor nicht noch nur auch als dann denn dass wenn jede jeder jedes alle man sich sie ihr ihm ihn ich du er es wir im in an am um zu so hat haben hast kommt welche welcher welches welchen naechstes').split(' '));\nconst woerter = (t) => String(t || '').toLowerCase()\n  .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')\n  .replace(/\\*\\*/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\\s+/)\n  .filter(w => (w.length >= 3 || /^\\d+$/.test(w)) && !STOP.has(w));\nconst menge = (t) => new Set(woerter(t));\nconst jaccard = (a, b) => {\n  if (!a.size || !b.size) return 0;\n  let gleich = 0; for (const w of a) if (b.has(w)) gleich++;\n  return gleich / (a.size + b.size - gleich);\n};\nconst kern = (t) => woerter(t).join(' ');\n\nconst bestand = [\n  ...s.vergleich.map(r => ({ titel: r.titel, frage: menge(r.frage), loesung: kern(String(r.loesung).split(' ').slice(0, 4).join(' ')) })),\n  ...Object.values(s.akzeptiert).map(r => ({ titel: r.titel, frage: menge(r.frage), loesung: kern(r.loesung_kurz) })),\n];\nconst doppelt = (k) => {\n  const f = menge(k.frage), l = kern(k.loesung_kurz);\n  for (const b of bestand) {\n    const sim = jaccard(f, b.frage);\n    if (sim >= cfg.aehnlich_ab) return `ähnlich wie „${b.titel}“`;\n    if (l && b.loesung && (b.loesung.startsWith(l) || l.startsWith(b.loesung)) && sim >= 0.25) return `gleiche Lösung wie „${b.titel}“`;\n  }\n  return null;\n};\n\n// --- Slots füllen ---\nlet neu = 0;\nfor (const k of vorher.kandidaten) {\n  if (s.akzeptiert[k.slot]) continue;\n  const u = urteil[k.id];\n  let grund = null;\n  if (!u) grund = 'nicht geprüft';\n  else if (u.korrekt !== true) grund = `falsch (Prüfer: ${u.eigene_loesung || '?'})`;\n  else if (u.eindeutig !== true) grund = 'nicht eindeutig';\n  else if (u.verstaendlich === false) grund = 'unklar';\n  else if (u.schon_da === true) grund = 'gab es schon (Prüfer)';\n  else grund = doppelt(k);\n  if (grund) { s.abgelehnt.push({ titel: k.titel, grund }); continue; }\n  s.akzeptiert[k.slot] = k;\n  bestand.push({ titel: k.titel, frage: menge(k.frage), loesung: kern(k.loesung_kurz) });\n  neu++;\n}\n\ns.versuch += 1;\ns.fertig = s.slots.every(x => s.akzeptiert[x.id]);\ns.letzte_runde = { kandidaten: vorher.kandidaten.length, angenommen: neu };\nreturn [{ json: s }];\n"
       },
-      "id": "1dbaba14-bdae-435d-8824-e8bfa40d62ef",
+      "id": "6ef599da-85f4-42a4-9762-2bfa1e4113c9",
       "name": "Auswerten (falsch? doppelt?)",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -262,7 +262,7 @@
           },
           "conditions": [
             {
-              "id": "d3f9719b-8122-4224-851c-61079bfbb24f",
+              "id": "a53acfc8-3589-42ab-ad1f-f2b0eb4e6045",
               "leftValue": "={{ $json.fertig || $json.versuch >= $json.max_versuche }}",
               "rightValue": "",
               "operator": {
@@ -277,7 +277,7 @@
         "looseTypeValidation": true,
         "options": {}
       },
-      "id": "885f6f31-0210-425a-85ee-51f65c6675b2",
+      "id": "3702a0d3-48b2-4d4e-843c-a7772f775fe9",
       "name": "Fertig?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
@@ -290,7 +290,7 @@
       "parameters": {
         "jsCode": "const cfg = $('Einstellungen').first().json;\nconst s = $input.first().json;\nconst STUFEN = ['leicht', 'mittel', 'schwer'];\nconst sauber = (k) => ({\n  schwierigkeit: k.schwierigkeit, rubrik: k.rubrik, titel: k.titel, frage: k.frage,\n  loesung_kurz: k.loesung_kurz, loesung_text: k.loesung_text, schritte: k.schritte,\n  typischer_fehler: k.typischer_fehler,\n});\n\nconst tage = [];\nfor (let t = 0; t < cfg.tage; t++) {\n  const drei = STUFEN.map((_, i) => s.akzeptiert[`t${t}_${i}`]);\n  if (drei.every(Boolean)) tage.push(drei.map(sauber));\n}\nconst reserve = s.slots.filter(x => x.gruppe === 'reserve' && s.akzeptiert[x.id]).map(x => sauber(s.akzeptiert[x.id]));\n\nconst zeit = new Date().toISOString().replace(/[:.]/g, '-');\nconst auftrag = { erstellt: new Date().toISOString(), tage, reserve };\nconst anzahl = tage.length * 3 + reserve.length;\nconst gesamt = s.slots.length;\n\nlet bericht = `🧠 Kopfsache Nachschub\\n`;\nif (anzahl) {\n  bericht += `✅ ${tage.length} neue(r) Tag(e)` + (reserve.length ? ` + ${reserve.length} Ersatzrätsel` : '') + `\\n`;\n  tage.forEach((t, i) => { bericht += `\\nTag +${i + 1}:\\n` + t.map(r => `• ${r.schwierigkeit}: ${r.titel} → ${r.loesung_kurz}`).join('\\n') + '\\n'; });\n  if (reserve.length) bericht += `\\nErsatz:\\n` + reserve.map(r => `• ${r.schwierigkeit}: ${r.titel} → ${r.loesung_kurz}`).join('\\n') + '\\n';\n  bericht += `\\nBilder werden jetzt auf GitHub gezeichnet (ca. 2 Min.).`;\n} else {\n  bericht += `⚠️ Diesmal kein Rätsel geschafft.`;\n}\nif (anzahl < gesamt) bericht += `\\n⚠️ ${gesamt - anzahl} von ${gesamt} Plätzen nicht gefüllt (${s.versuch} Runden, ${s.abgelehnt.length} verworfen).`;\nif (s.abgelehnt.length) bericht += `\\nVerworfen: ` + s.abgelehnt.slice(-6).map(a => `${a.titel} (${a.grund})`).join('; ');\n\nreturn [{ json: {\n  speichern: anzahl > 0,\n  pfad: `neu/auftrag-${zeit}.json`,\n  github_body: {\n    message: `Nachschub: ${tage.length} Tag(e), ${reserve.length} Ersatz`,\n    content: Buffer.from(JSON.stringify(auftrag, null, 2), 'utf8').toString('base64'),\n    branch: cfg.branch,\n  },\n  bericht: bericht.slice(0, 4000),\n} }];\n"
       },
-      "id": "717a5304-3098-419e-b755-a8339a236eb8",
+      "id": "630c6635-065b-47dc-946d-5f66810d4d4c",
       "name": "Auftrag bauen",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -310,7 +310,7 @@
           },
           "conditions": [
             {
-              "id": "51e3e739-143d-41d5-b44d-27fbd91ffc38",
+              "id": "0313b425-4391-4ee8-ac11-8cafcd6671a0",
               "leftValue": "={{ $json.speichern }}",
               "rightValue": "",
               "operator": {
@@ -325,7 +325,7 @@
         "looseTypeValidation": true,
         "options": {}
       },
-      "id": "0ebfcd2f-f119-484d-aaa9-7d7164f4c3ea",
+      "id": "5706de57-aa23-43c1-9748-b46a75e5bedd",
       "name": "Etwas zu speichern?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
@@ -358,7 +358,7 @@
         "jsonBody": "={{ JSON.stringify($json.github_body) }}",
         "options": {}
       },
-      "id": "d59dea7c-4e69-48f5-9591-a5542bbd91c7",
+      "id": "057a69b1-d299-4d96-a862-b182cc7a8454",
       "name": "Auftrag ins Repo legen",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -375,7 +375,7 @@
           "appendAttribution": false
         }
       },
-      "id": "e11ec673-9a1d-406f-b0fa-ae3dbdd74b26",
+      "id": "7496f7be-efd5-4c76-a07f-a1f1a56c9fa3",
       "name": "Telegram: Bericht",
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
@@ -383,7 +383,7 @@
         3300,
         0
       ],
-      "webhookId": "078d21f0-60a1-45b4-aeea-e0411086055a"
+      "webhookId": "669c2d30-17ee-461d-97f3-8cc7fe6515ed"
     },
     {
       "parameters": {
@@ -392,7 +392,7 @@
         "width": 520,
         "color": 5
       },
-      "id": "d6216998-ee95-4540-8519-39473f77e6e0",
+      "id": "8cbca843-3fb7-4963-b3ca-fcc62ee578a6",
       "name": "Notiz",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
