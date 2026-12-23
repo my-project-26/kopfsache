@@ -345,6 +345,29 @@
         "posts/48-weg.jpg",
         "posts/49-weg.jpg"
       ]
+    },
+    {
+      "tag": 16,
+      "raetsel_nr": [
+        52,
+        53,
+        54
+      ],
+      "titel": "Was bin ich? · Der Wochentag · Die Uhren-Falle",
+      "bilder": [
+        "posts/52-frage.jpg",
+        "posts/53-frage.jpg",
+        "posts/54-frage.jpg",
+        "posts/52-loesung.jpg",
+        "posts/53-loesung.jpg",
+        "posts/54-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Was bin ich?\n2️⃣ Mittel: Der Wochentag\n3️⃣ Schwer: Die Uhren-Falle\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache",
+      "wege": [
+        "posts/52-weg.jpg",
+        "posts/53-weg.jpg",
+        "posts/54-weg.jpg"
+      ]
     }
   ],
   "reserve_nr": [

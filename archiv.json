@@ -476,6 +476,36 @@
    "loesung": "5 kg Der feste Anteil (Trockenmasse) beträgt 1% von 10 kg = 0,1 kg. Wenn dieser Anteil nun 2% des neuen Gewichts ausmacht, wiegt die Melone 5 kg.",
    "quelle": "n8n",
    "erstellt": "2026-12-18"
+  },
+  {
+   "nr": 52,
+   "schwierigkeit": "leicht",
+   "titel": "Was bin ich?",
+   "rubrik": "DER KREUZWORT-JOURNALIST",
+   "frage": "Ich habe einen Rücken, aber keine Knochen. Ich stehe im Regal und erzähle dir spannende Geschichten, ohne ein einziges Wort zu sprechen.  Was bin ich?",
+   "loesung": "Ein Buch Ein Buch hat einen Buchrücken und enthält Geschichten zum Lesen.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-23"
+  },
+  {
+   "nr": 53,
+   "schwierigkeit": "mittel",
+   "titel": "Der Wochentag",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Wenn der Tag vor vorgestern ein Mittwoch war...  Welcher Wochentag ist dann morgen?",
+   "loesung": "Sonntag Der Tag vor vorgestern war Mittwoch, also war vorgestern Donnerstag, gestern Freitag, heute Samstag und morgen Sonntag.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-23"
+  },
+  {
+   "nr": 54,
+   "schwierigkeit": "schwer",
+   "titel": "Die Uhren-Falle",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Eine Kirchturmuhr schlägt um 6:00 Uhr morgens genau 6-mal. Der Anschlag dauert dabei insgesamt 5 Sekunden.  Wie lange dauert es, bis die Uhr um 12:00 Uhr mittags 12-mal schlägt?",
+   "loesung": "11 Sekunden Bei 6 Schlägen gibt es 5 Pausen dazwischen (5 Sekunden, also 1 Sekunde pro Pause). Bei 12 Schlägen gibt es 11 Pausen.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-23"
   }
  ]
 }
