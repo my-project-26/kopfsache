@@ -1,0 +1,50 @@
+{
+  "erstellt": "2026-12-23T14:05:26.953Z",
+  "tage": [
+    [
+      {
+        "schwierigkeit": "leicht",
+        "rubrik": "DER KREUZWORT-JOURNALIST",
+        "titel": "Was bin ich?",
+        "frage": "Ich habe einen Rücken, aber keine Knochen. Ich stehe im Regal und erzähle dir spannende Geschichten, ohne ein einziges Wort zu sprechen.\n\nWas bin ich?",
+        "loesung_kurz": "Ein Buch",
+        "loesung_text": "Ein Buch hat einen Buchrücken und enthält Geschichten zum Lesen.",
+        "schritte": [
+          "Es hat einen **Rücken**.",
+          "Es steht im **Regal**.",
+          "Es enthält **Geschichten**."
+        ],
+        "typischer_fehler": "Ein Mensch - weil Menschen auch einen Rücken haben."
+      },
+      {
+        "schwierigkeit": "mittel",
+        "rubrik": "DIE ERGOTHERAPEUTIN",
+        "titel": "Der Wochentag",
+        "frage": "Wenn der Tag vor vorgestern ein Mittwoch war...\n\nWelcher Wochentag ist dann morgen?",
+        "loesung_kurz": "Sonntag",
+        "loesung_text": "Der Tag vor vorgestern war Mittwoch, also war vorgestern Donnerstag, gestern Freitag, heute Samstag und morgen Sonntag.",
+        "schritte": [
+          "Tag vor vorgestern = **Mittwoch**.",
+          "Gestern war **Freitag**.",
+          "Heute ist Samstag, also ist morgen **Sonntag**."
+        ],
+        "typischer_fehler": "Samstag - weil man sich beim Zurückzählen vertan hat."
+      },
+      {
+        "schwierigkeit": "schwer",
+        "rubrik": "DER DENKSPORTLER",
+        "titel": "Die Uhren-Falle",
+        "frage": "Eine Kirchturmuhr schlägt um 6:00 Uhr morgens genau 6-mal. Der Anschlag dauert dabei insgesamt 5 Sekunden.\n\nWie lange dauert es, bis die Uhr um 12:00 Uhr mittags 12-mal schlägt?",
+        "loesung_kurz": "11 Sekunden",
+        "loesung_text": "Bei 6 Schlägen gibt es 5 Pausen dazwischen (5 Sekunden, also 1 Sekunde pro Pause). Bei 12 Schlägen gibt es 11 Pausen.",
+        "schritte": [
+          "6 Schläge haben **5 Pausen**.",
+          "5 Pausen dauern 5 Sek., also 1 Sek. pro **Pause**.",
+          "12 Schläge haben **11 Pausen** = 11 Sekunden."
+        ],
+        "typischer_fehler": "10 Sekunden - weil fälschlicherweise verdoppelt wird."
+      }
+    ]
+  ],
+  "reserve": []
+}
