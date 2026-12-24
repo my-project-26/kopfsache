@@ -368,6 +368,29 @@
         "posts/53-weg.jpg",
         "posts/54-weg.jpg"
       ]
+    },
+    {
+      "tag": 17,
+      "raetsel_nr": [
+        55,
+        56,
+        57
+      ],
+      "titel": "Was passt nicht? · Der Geburtstag · Das Familien-Alter",
+      "bilder": [
+        "posts/55-frage.jpg",
+        "posts/56-frage.jpg",
+        "posts/57-frage.jpg",
+        "posts/55-loesung.jpg",
+        "posts/56-loesung.jpg",
+        "posts/57-loesung.jpg"
+      ],
+      "caption": "3 Rätsel – wie weit kommst du? 🧠\n\n1️⃣ Leicht: Was passt nicht?\n2️⃣ Mittel: Der Geburtstag\n3️⃣ Schwer: Das Familien-Alter\n\nWisch dich durch – die Lösungen kommen ganz am Ende 👉\nSchreib in die Kommentare, wie viele du geschafft hast: 1, 2 oder alle 3?\n\n#rätsel #rätselspaß #gehirnjogging #denksport #knobeln #logikrätsel #gedächtnistraining #denkaufgabe #rätselzeit #kopfsache",
+      "wege": [
+        "posts/55-weg.jpg",
+        "posts/56-weg.jpg",
+        "posts/57-weg.jpg"
+      ]
     }
   ],
   "reserve_nr": [

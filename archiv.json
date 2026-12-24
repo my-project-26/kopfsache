@@ -506,6 +506,36 @@
    "loesung": "11 Sekunden Bei 6 Schlägen gibt es 5 Pausen dazwischen (5 Sekunden, also 1 Sekunde pro Pause). Bei 12 Schlägen gibt es 11 Pausen.",
    "quelle": "n8n",
    "erstellt": "2026-12-23"
+  },
+  {
+   "nr": 55,
+   "schwierigkeit": "leicht",
+   "titel": "Was passt nicht?",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Welches Wort passt in dieser Reihe absolut nicht zu den anderen?  Apfel – Banane – Karotte – Kirsche – Erdbeere  Finde den Ausreißer!",
+   "loesung": "Karotte Karotte ist ein Gemüse, während alle anderen Obstsorten sind.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-24"
+  },
+  {
+   "nr": 56,
+   "schwierigkeit": "mittel",
+   "titel": "Der Geburtstag",
+   "rubrik": "DIE ERGOTHERAPEUTIN",
+   "frage": "Anna feiert heute ihren Geburtstag. Sie wird in diesem Jahr genau 18 Jahre alt.  Aber sie hatte erst 4 echte Geburtstage in ihrem Leben.  An welchem Tag ist sie geboren?",
+   "loesung": "29. Februar Anna ist in einem Schalttag am 29. Februar geboren. Diesen Tag gibt es im Kalender nur alle vier Jahre.",
+   "quelle": "n8n",
+   "erstellt": "2026-12-24"
+  },
+  {
+   "nr": 57,
+   "schwierigkeit": "schwer",
+   "titel": "Das Familien-Alter",
+   "rubrik": "DER DENKSPORTLER",
+   "frage": "Ein Vater und sein Sohn sind zusammen 50 Jahre alt.  Der Vater ist genau 50 Jahre älter als sein Sohn.  Wie alt ist der Sohn?",
+   "loesung": "0 Jahre (Baby) Wenn der Vater 50 Jahre älter ist als sein Sohn und beide zusammen 50 zählen, muss der Sohn gerade erst geboren sein (0 Jahre).",
+   "quelle": "n8n",
+   "erstellt": "2026-12-24"
   }
  ]
 }
